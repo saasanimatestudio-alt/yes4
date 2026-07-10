@@ -79,7 +79,7 @@ export const metadata: Metadata = {
     images: ['/og-image.jpg'],
   },
   verification: {
-    google: 'your-google-verification-code',
+    google: 'google-site-verification-code', // Replace with your actual Google Search Console verification code
   },
   alternates: {
     canonical: 'https://saasanimate.com',
