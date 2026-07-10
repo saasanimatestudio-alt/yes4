@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Promo Videos | SaaS Animate',
   description: 'High-impact SaaS promo videos crafted for paid social, display ads, and landing pages. Short-form 6, 15, and 30-second animated cuts designed to stop the scroll and drive conversions.',
   keywords: 'SaaS promo video, software promotional video, paid social video ads, display ad animation, landing page video, short-form SaaS video, product promo animation, startup promo video, B2B promotional video, tech marketing video',
+  alternates: {
+    canonical: 'https://saasanimate.com/services/promo-videos',
+  },
 };
 
 const benefits = [

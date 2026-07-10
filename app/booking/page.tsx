@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Book a Call — Free Strategy Session',
   description:
     'Book a free 30-minute strategy call via Google Meet. We\'ll discuss your project, scope the work, and send a tailored proposal within 24 hours.',
+  alternates: {
+    canonical: 'https://saasanimate.com/booking',
+  },
   openGraph: {
     title: 'Book a Call — Free Strategy Session',
     description:

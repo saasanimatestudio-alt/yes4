@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Blog — SaaS Video Insights',
   description:
     'Practical guides, case studies and frameworks from a studio that\'s shipped 300+ videos for SaaS companies.',
+  alternates: {
+    canonical: 'https://saasanimate.com/blog',
+  },
   openGraph: {
     title: 'Blog — SaaS Video Insights',
     description:

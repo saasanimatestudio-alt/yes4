@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Cybersecurity Animation Services | SaaS Animate',
   description: 'Specialized cybersecurity animation and explainer videos for security platforms, threat detection tools, compliance solutions, and enterprise security software. Build trust and explain complex security concepts with professional animations.',
   keywords: 'cybersecurity animation, security explainer video, threat detection demo video, SIEM platform video, endpoint security animation, compliance software launch video, network security marketing video, data protection video, zero trust architecture animation, SOC platform video',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/cybersecurity',
+  },
   openGraph: {
     title: 'Cybersecurity Animation Services | SaaS Animate',
     description: 'Specialized cybersecurity animation and explainer videos for security platforms, threat detection tools, compliance solutions, and enterprise security software.',

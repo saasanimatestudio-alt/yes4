@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'SaaS Launch Videos | Product Launch Films | SaaS Animate',
   description: 'Professional SaaS launch videos that make your product debut unforgettable. We create cinematic launch films for Product Hunt, investor announcements, and major releases. Drive awareness, excitement, and early adoption with compelling launch storytelling.',
   keywords: 'SaaS launch video, product launch film, Product Hunt video, startup launch video, software launch animation, new product video, SaaS release video, tech product launch, startup announcement video, product debut film',
+  alternates: {
+    canonical: 'https://saasanimate.com/services/launch-videos',
+  },
 };
 
 const benefits = [

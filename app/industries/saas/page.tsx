@@ -6,6 +6,9 @@ import { ArrowRight, CheckCircle, TrendingUp, Users, Zap } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'SaaS Video Production — SaaS Animate',
   description: 'Specialized explainer videos, demo videos, and launch films for SaaS companies. Drive conversions with video built for the SaaS buyer journey.',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/saas',
+  },
   openGraph: {
     title: 'SaaS Video Production — SaaS Animate',
     description: 'Specialized explainer videos, demo videos, and launch films for SaaS companies. Drive conversions with video built for the SaaS buyer journey.',

@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'HR Tech Animation Services | SaaS Animate',
   description: 'Specialized HR tech animation and explainer videos for recruiting platforms, HRIS systems, performance management tools, and employee engagement software. Boost conversions with professional HR tech videos.',
   keywords: 'HR tech animation, HRIS explainer video, recruiting platform video, employee engagement animation, performance management demo video, HR software launch video, talent acquisition video, workforce management animation, HR tech marketing video, people operations video',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/hr-tech',
+  },
   openGraph: {
     title: 'HR Tech Animation Services | SaaS Animate',
     description: 'Specialized HR tech animation and explainer videos for recruiting platforms, HRIS systems, performance management tools, and employee engagement software.',

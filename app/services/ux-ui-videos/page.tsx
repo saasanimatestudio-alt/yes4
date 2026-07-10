@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'UX/UI Motion Design Videos | Interface Animation | SaaS Animate',
   description: 'Professional UX/UI motion design videos that bring your interface to life. We create engaging interface animations, micro-interactions, and UI choreography that showcase your product\'s user experience. Perfect for landing pages, investor decks, and product launches.',
   keywords: 'UX motion design, UI animation video, interface animation, micro-interactions video, SaaS UI video, product interface video, user experience animation, app demo video, software UI motion, digital product animation',
+  alternates: {
+    canonical: 'https://saasanimate.com/services/ux-ui-videos',
+  },
 };
 
 const benefits = [

@@ -78,9 +78,6 @@ export const metadata: Metadata = {
       'High-converting SaaS explainer, demo, product and launch videos crafted by specialists.',
     images: ['/og-image.jpg'],
   },
-  verification: {
-    google: 'your-google-verification-code',
-  },
   alternates: {
     canonical: 'https://saasanimate.com',
   },

@@ -6,6 +6,9 @@ import { ArrowRight, Code, Terminal, Users, Zap } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Developer Tools Video Production — SaaS Animate',
   description: 'Technical explainer videos for developer tools, APIs, and infrastructure platforms. Speak directly to engineers with clear, code-aware content.',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/developer-tools',
+  },
   openGraph: {
     title: 'Developer Tools Video Production — SaaS Animate',
     description: 'Technical explainer videos for developer tools, APIs, and infrastructure platforms. Speak directly to engineers with clear, code-aware content.',

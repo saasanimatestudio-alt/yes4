@@ -6,6 +6,9 @@ import { ArrowRight, TrendingUp, Shield, Zap, Building2 } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Fintech Video Production — SaaS Animate',
   description: 'Explainer videos and product demos for fintech companies. Simplify complex financial products with clear, compliant video content.',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/fintech',
+  },
   openGraph: {
     title: 'Fintech Video Production — SaaS Animate',
     description: 'Explainer videos and product demos for fintech companies. Simplify complex financial products with clear, compliant video content.',

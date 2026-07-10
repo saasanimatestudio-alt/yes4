@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   title: 'Services — SaaS Video Production',
   description:
     'We produce SaaS explainer videos, demo videos, UX/UI motion, product films, brand videos, promo content, and launch videos — all engineered for conversion.',
+  alternates: {
+    canonical: 'https://saasanimate.com/services',
+  },
   openGraph: {
     title: 'Services — SaaS Video Production',
     description:

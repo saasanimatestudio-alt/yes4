@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'SaaS Product Films | Brand Story Videos | SaaS Animate',
   description: 'Professional SaaS product films that tell your brand story. We create cinematic brand videos, company stories, and product documentaries that build emotional connection with buyers, investors, and talent. Perfect for about pages, investor decks, and recruitment.',
   keywords: 'SaaS brand video, product film, company story video, startup brand film, SaaS documentary, brand storytelling video, tech company video, founder story video, SaaS brand content, corporate brand film',
+  alternates: {
+    canonical: 'https://saasanimate.com/services/product-films',
+  },
 };
 
 const benefits = [

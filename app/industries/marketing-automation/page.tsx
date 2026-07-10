@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Marketing Automation Animation Services | SaaS Animate',
   description: 'Specialized marketing automation animation and explainer videos for email platforms, campaign management tools, lead nurturing solutions, and marketing analytics software. Drive conversions with professional marketing videos.',
   keywords: 'marketing automation animation, email marketing explainer video, campaign management demo video, lead nurturing video, marketing analytics animation, ABM platform video, marketing ROI video, demand generation animation, B2B marketing video, martech launch video',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/marketing-automation',
+  },
   openGraph: {
     title: 'Marketing Automation Animation Services | SaaS Animate',
     description: 'Specialized marketing automation animation and explainer videos for email platforms, campaign management tools, lead nurturing solutions, and marketing analytics software.',

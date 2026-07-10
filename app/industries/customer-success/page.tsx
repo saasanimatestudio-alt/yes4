@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Customer Success Animation Services | SaaS Animate',
   description: "Specialized customer success animation and explainer videos for CS platforms, onboarding tools, retention software, and customer health analytics. Improve retention with professional customer success videos.",
   keywords: 'customer success animation, CS platform explainer video, onboarding software demo video, customer retention video, churn reduction animation, customer health analytics video, NPS platform video, customer journey mapping animation, SaaS retention video, client success marketing video',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/customer-success',
+  },
   openGraph: {
     title: 'Customer Success Animation Services | SaaS Animate',
     description: "Specialized customer success animation and explainer videos for CS platforms, onboarding tools, retention software, and customer health analytics.",

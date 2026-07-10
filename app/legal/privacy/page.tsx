@@ -6,6 +6,9 @@ import { ArrowRight, Clock, CheckCircle } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Privacy Policy — SaaS Animate',
   description: 'Privacy Policy for SaaS Animate. We respect your privacy and are committed to protecting your personal data. Learn how we collect, use, and safeguard your information.',
+  alternates: {
+    canonical: 'https://saasanimate.com/legal/privacy',
+  },
 };
 
 export default function PrivacyPolicyPage() {

@@ -6,6 +6,9 @@ import { ArrowRight, Building2, TrendingUp, Shield, Users } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Enterprise Software Video Production — SaaS Animate',
   description: 'Strategic explainer videos and sales enablement content for enterprise software companies. Win more deals with video built for complex sales cycles.',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/enterprise',
+  },
   openGraph: {
     title: 'Enterprise Software Video Production — SaaS Animate',
     description: 'Strategic explainer videos and sales enablement content for enterprise software companies. Win more deals with video built for complex sales cycles.',

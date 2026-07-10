@@ -15,11 +15,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const study = caseStudies.find((cs) => cs.slug === slug);
   if (!study) return { title: 'Case Study Not Found' };
   return {
-    title: `${study.client} — ${study.title} | SaaS Animate Case Study`,
-    description: `How SaaS Animate helped ${study.client} create a ${study.duration} ${study.catLabel.toLowerCase()} that delivered measurable results.`,
+    title: `${study.title} — Case Study | SaaS Animate`,
+    description: `How SaaS Animate created a ${study.duration} ${study.catLabel.toLowerCase()} that delivered measurable results. See the full breakdown.`,
+    alternates: {
+      canonical: `https://saasanimate.com/case-studies/${study.slug}`,
+    },
     openGraph: {
-      title: `${study.client} — ${study.title} | SaaS Animate`,
-      description: `How SaaS Animate helped ${study.client} create a ${study.duration} ${study.catLabel.toLowerCase()} that delivered measurable results.`,
+      title: `${study.title} — Case Study | SaaS Animate`,
+      description: `How SaaS Animate created a ${study.duration} ${study.catLabel.toLowerCase()} that delivered measurable results.`,
     },
   };
 }
@@ -72,7 +75,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
 
           <Reveal delay={150}>
             <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl leading-tight tracking-tight mb-4">
-              {study.title} <span className="text-fg-muted">for {study.client}</span>
+              {study.title}
             </h1>
           </Reveal>
 
@@ -133,7 +136,7 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           <Reveal>
             <div className="section-label">The Challenge</div>
             <h2 className="font-serif text-3xl md:text-4xl tracking-tight mb-8">
-              What {study.client} was <em className="text-accent">up against</em>.
+              What we were <em className="text-accent">up against</em>.
             </h2>
           </Reveal>
           <Reveal delay={100}>
@@ -257,12 +260,12 @@ export default async function CaseStudyPage({ params }: { params: Promise<{ slug
           {prevStudy ? (
             <Link href={`/case-studies/${prevStudy.slug}`} className="flex items-center gap-2 text-fg-dim hover:text-accent transition-colors">
               <ArrowLeft className="w-4 h-4" />
-              <span className="text-sm">{prevStudy.client} — {prevStudy.title}</span>
+              <span className="text-sm">{prevStudy.title}</span>
             </Link>
           ) : <div />}
           {nextStudy ? (
             <Link href={`/case-studies/${nextStudy.slug}`} className="flex items-center gap-2 text-fg-dim hover:text-accent transition-colors">
-              <span className="text-sm">{nextStudy.client} — {nextStudy.title}</span>
+              <span className="text-sm">{nextStudy.title}</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           ) : <div />}

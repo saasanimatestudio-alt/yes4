@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'SaaS Demo Videos | Product Demo Video Production | SaaS Animate',
   description: 'Professional SaaS demo videos that showcase your product in action. We create engaging product demonstrations that drive trial signups and accelerate sales cycles. Perfect for pricing pages, sales decks, and onboarding.',
   keywords: 'SaaS demo video, product demo video, software demonstration video, SaaS product walkthrough, interactive demo video, B2B SaaS demo, feature demo video, sales demo video, product tour video, SaaS video production',
+  alternates: {
+    canonical: 'https://saasanimate.com/services/demo-videos',
+  },
 };
 
 const benefits = [

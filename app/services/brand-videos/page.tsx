@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Brand Videos | SaaS Animate',
   description: 'Professional SaaS brand videos that capture your company\'s soul. We create manifesto films, culture pieces, origin stories, and company story videos that build emotional connection and trust with your audience.',
   keywords: 'SaaS brand video, company story video, brand manifesto film, culture video production, SaaS origin story, corporate brand video, tech company video, startup brand film, SaaS culture video, brand identity video',
+  alternates: {
+    canonical: 'https://saasanimate.com/services/brand-videos',
+  },
 };
 
 const benefits = [

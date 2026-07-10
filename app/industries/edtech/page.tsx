@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'EdTech Animation Services | SaaS Animate',
   description: 'Professional EdTech animation and explainer videos for learning platforms, LMS systems, student engagement tools, and educational software. Increase enrollments and engagement with compelling educational videos.',
   keywords: 'EdTech animation, eLearning explainer video, LMS demo video, online course promotion video, student engagement animation, educational software launch video, training platform video, K-12 education animation, higher ed marketing video, corporate learning video',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/edtech',
+  },
   openGraph: {
     title: 'EdTech Animation Services | SaaS Animate',
     description: 'Professional EdTech animation and explainer videos for learning platforms, LMS systems, student engagement tools, and educational software.',

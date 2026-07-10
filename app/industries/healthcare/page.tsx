@@ -6,6 +6,9 @@ import { ArrowRight, Heart, Shield, Users, Clock } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Healthcare Video Production — SaaS Animate',
   description: 'Patient-friendly and HIPAA-compliant explainer videos for healthcare companies, digital health startups, and medical device manufacturers.',
+  alternates: {
+    canonical: 'https://saasanimate.com/industries/healthcare',
+  },
   openGraph: {
     title: 'Healthcare Video Production — SaaS Animate',
     description: 'Patient-friendly and HIPAA-compliant explainer videos for healthcare companies, digital health startups, and medical device manufacturers.',

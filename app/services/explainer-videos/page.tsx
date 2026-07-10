@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'SaaS Explainer Videos | SaaS Animate',
   description: 'Professional SaaS explainer videos that convert. We create 60-120 second animated stories that explain what your software does, who it\'s for, and why it matters. Perfect for landing pages, demos, and marketing campaigns.',
   keywords: 'SaaS explainer video, software explainer animation, product demo video, SaaS marketing video, animated explainer video, startup explainer video, B2B SaaS video, tech explainer animation, software demonstration video, SaaS launch video',
+  alternates: {
+    canonical: 'https://saasanimate.com/services/explainer-videos',
+  },
 };
 
 const benefits = [

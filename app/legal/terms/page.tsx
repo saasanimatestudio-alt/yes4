@@ -6,6 +6,9 @@ import { ArrowRight, CheckCircle } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Terms of Service — SaaS Animate',
   description: 'Terms of Service for SaaS Animate. Read our terms and conditions for using our website and animation services.',
+  alternates: {
+    canonical: 'https://saasanimate.com/legal/terms',
+  },
 };
 
 export default function TermsOfServicePage() {
